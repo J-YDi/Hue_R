@@ -5,7 +5,7 @@
 [![Open the app](https://img.shields.io/badge/Open%20the%20app-j--ydi.github.io%2FHue__R-2c86c8?style=for-the-badge)](https://j-ydi.github.io/Hue_R/)
 [![Deploy](https://github.com/J-YDi/Hue_R/actions/workflows/deploy-shinylive.yml/badge.svg)](https://github.com/J-YDi/Hue_R/actions/workflows/deploy-shinylive.yml)
 ![Shinylive](https://img.shields.io/badge/runs%20in%20the%20browser-Shinylive%20%2F%20webR-75AADB)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.24683313)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24683313.svg)](https://doi.org/10.5281/zenodo.24683313)
 
 **👉 https://j-ydi.github.io/Hue_R/**
 
