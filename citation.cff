@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use Hue R, please cite it as below."
+title: "Hue R: every named colour and palette of R, with RGB/HEX codes and a colour-blindness check"
+type: software
+authors:
+  - family-names: Dias
+    given-names: Jean-Yves
+    orcid: "https://orcid.org/0009-0003-6635-4100"
+    affiliation: "Laboratoire de Biologie des Organismes et des Écosystèmes Aquatiques-BOREA, Muséum national d’Histoire naturelle (MNHN), SU, CNRS, IRD, UA, Paris F-75005, France"
+repository-code: "https://github.com/J-YDi/Hue_R"
+url: "https://j-ydi.github.io/Hue_R/"
+license: MIT
+doi: 
+version: 1.0.0
+date-released: "2026-11-23"
+keywords:
+  - R
+  - Shiny
+  - Shinylive
+  - colour palettes
+  - colour vision deficiency
+  - accessibility
+  - data visualisation
